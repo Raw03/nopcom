@@ -1,0 +1,14 @@
+{
+  "name": "nopcommerce-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "codegen": "playwright codegen --target=playwright-test https://parabank.parasoft.com/parabank/index.htm",
+    "test": "playwright test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "typescript": "^5.9.3"
+  }
+}
